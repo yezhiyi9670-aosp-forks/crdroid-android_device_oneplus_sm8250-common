@@ -12,10 +12,10 @@
     <bool name="config_show_battery_cycle_count" translatable="false">true</bool>
 
         <!-- Show battery Design Capacity -->
-    <bool name="config_show_battery_design_capacity">false</bool>
+    <bool name="config_show_battery_design_capacity">true</bool>
     
     <!-- Show battery Maximum Capacity -->
-    <bool name="config_show_battery_maximum_capacity">false</bool>
+    <bool name="config_show_battery_maximum_capacity">true</bool>
 
     <!-- Whether or not the device is capable of multiple levels of vibration intensity.
          Note that this is different from whether it can control the vibration amplitude as some
